@@ -1,0 +1,350 @@
+
+graph
+freqThreshold is: 2843
+setPaths calculate MNI number: 147
+total calculate MNI number: 1995
+setPaths time is: 9.98798
+createNodeSignatures time is: 548.036
+makePattern time is: 18.4481
+total time is: 576.472
+
+average time is : 1.44118e+08
+
+
+
+freqThreshold is: 2843
+setPaths calculate MNI number: 147
+total calculate MNI number: 850
+setPaths time is: 9.97898
+createNodeSignatures time is: 119.018
+makePattern time is: 20.8857
+total time is: 149.883
+
+average time is : 3.74707e+07
+
+
+
+freqThreshold is: 2843
+setPaths calculate MNI number: 147
+total calculate MNI number: 3038
+setPaths time is: 10.1963
+createNodeSignatures time is: 955.271
+makePattern time is: 19.7523
+total time is: 985.22
+
+average time is : 2.46305e+08
+
+
+chain
+freqThreshold is: 2843
+setPaths calculate MNI number: 147
+total calculate MNI number: 1957
+setPaths time is: 10.0037
+createNodeSignatures time is: 568.378
+makePattern time is: 29.2159
+total time is: 607.597
+
+average time is : 1.51899e+08
+
+
+
+freqThreshold is: 2843
+setPaths calculate MNI number: 147
+total calculate MNI number: 795
+setPaths time is: 10.0219
+createNodeSignatures time is: 110.928
+makePattern time is: 11.2896
+total time is: 132.239
+
+average time is : 3.30598e+07
+
+
+
+freqThreshold is: 2843
+setPaths calculate MNI number: 147
+total calculate MNI number: 4356
+setPaths time is: 10.0614
+createNodeSignatures time is: 1520.21
+makePattern time is: 22.3557
+total time is: 1552.62
+
+average time is : 3.88156e+08
+
+
+tree
+freqThreshold is: 2843
+setPaths calculate MNI number: 60
+total calculate MNI number: 603
+setPaths time is: 2.25642
+createNodeSignatures time is: 27.9721
+makePattern time is: 11.9894
+total time is: 42.2181
+
+average time is : 1.05545e+07
+
+
+
+freqThreshold is: 2843
+setPaths calculate MNI number: 60
+total calculate MNI number: 603
+setPaths time is: 2.26122
+createNodeSignatures time is: 27.9674
+makePattern time is: 11.9557
+total time is: 42.1845
+
+average time is : 1.05461e+07
+
+
+
+freqThreshold is: 2843
+setPaths calculate MNI number: 60
+total calculate MNI number: 607
+setPaths time is: 2.24062
+createNodeSignatures time is: 38.8357
+makePattern time is: 12.3808
+total time is: 53.4574
+
+average time is : 1.33643e+07
+
+
+
+freqThreshold is: 2843
+setPaths calculate MNI number: 167
+total calculate MNI number: 758
+setPaths time is: 10.6483
+createNodeSignatures time is: 108.564
+makePattern time is: 13.5138
+total time is: 132.726
+
+average time is : 3.31816e+07
+
+
+
+freqThreshold is: 2843
+setPaths calculate MNI number: 167
+total calculate MNI number: 758
+setPaths time is: 10.5599
+createNodeSignatures time is: 108.888
+makePattern time is: 13.4879
+total time is: 132.936
+
+average time is : 3.32341e+07
+
+
+
+freqThreshold is: 2843
+setPaths calculate MNI number: 167
+total calculate MNI number: 758
+setPaths time is: 10.5078
+createNodeSignatures time is: 126.979
+makePattern time is: 13.4833
+total time is: 150.97
+
+average time is : 3.77426e+07
+
+
+
+freqThreshold is: 3250
+setPaths calculate MNI number: 80
+total calculate MNI number: 367
+setPaths time is: 7.66978
+createNodeSignatures time is: 40.606
+makePattern time is: 15.0905
+total time is: 63.3666
+
+average time is : 1.58417e+07
+
+
+
+freqThreshold is: 3200
+setPaths calculate MNI number: 80
+total calculate MNI number: 367
+setPaths time is: 7.22372
+createNodeSignatures time is: 40.3027
+makePattern time is: 17.4463
+total time is: 64.973
+
+average time is : 1.62433e+07
+
+
+
+freqThreshold is: 3400
+setPaths calculate MNI number: 81
+total calculate MNI number: 344
+setPaths time is: 6.91311
+createNodeSignatures time is: 31.4843
+makePattern time is: 12.8048
+total time is: 51.2025
+
+average time is : 1.28006e+07
+
+
+
+freqThreshold is: 3600
+setPaths calculate MNI number: 82
+total calculate MNI number: 300
+setPaths time is: 6.32816
+createNodeSignatures time is: 19.3877
+makePattern time is: 9.80889
+total time is: 35.5249
+
+average time is : 8.88122e+06
+
+
+
+freqThreshold is: 3800
+setPaths calculate MNI number: 80
+total calculate MNI number: 171
+setPaths time is: 5.2046
+createNodeSignatures time is: 6.87245
+makePattern time is: 5.54127
+total time is: 17.6184
+
+average time is : 4.40461e+06
+
+
+
+freqThreshold is: 3800
+setPaths calculate MNI number: 80
+total calculate MNI number: 171
+setPaths time is: 5.21924
+createNodeSignatures time is: 6.81807
+makePattern time is: 5.42104
+total time is: 17.4585
+
+average time is : 4.36462e+06
+
+
+
+freqThreshold is: 3800
+setPaths calculate MNI number: 74
+total calculate MNI number: 129
+setPaths time is: 4.99223
+createNodeSignatures time is: 2.73761
+makePattern time is: 1e-06
+total time is: 7.72993
+
+average time is : 1.93248e+06
+
+
+
+freqThreshold is: 3600
+setPaths calculate MNI number: 78
+total calculate MNI number: 307
+setPaths time is: 6.13463
+createNodeSignatures time is: 16.5474
+makePattern time is: 2e-06
+total time is: 22.6822
+
+average time is : 5.67056e+06
+
+
+
+freqThreshold is: 3400
+setPaths calculate MNI number: 77
+total calculate MNI number: 621
+setPaths time is: 6.71907
+createNodeSignatures time is: 38.5868
+makePattern time is: 10.0669
+total time is: 55.3729
+
+average time is : 1.38432e+07
+
+
+
+freqThreshold is: 3500
+setPaths calculate MNI number: 78
+total calculate MNI number: 450
+setPaths time is: 6.46047
+createNodeSignatures time is: 27.5145
+makePattern time is: 2e-06
+total time is: 33.9751
+
+average time is : 8.49379e+06
+
+
+
+freqThreshold is: 3300
+setPaths calculate MNI number: 74
+total calculate MNI number: 640
+setPaths time is: 6.84216
+createNodeSignatures time is: 51.0989
+makePattern time is: 13.6935
+total time is: 71.6348
+
+average time is : 1.79087e+07
+
+
+
+freqThreshold is: 3200
+setPaths calculate MNI number: 76
+total calculate MNI number: 441
+setPaths time is: 7.02051
+createNodeSignatures time is: 32.4085
+makePattern time is: 17.2133
+total time is: 56.6425
+
+average time is : 1.41606e+07
+
+
+
+freqThreshold is: 3500
+setPaths calculate MNI number: 78
+total calculate MNI number: 297
+setPaths time is: 6.47828
+createNodeSignatures time is: 17.7175
+makePattern time is: 0.518427
+total time is: 24.7143
+
+average time is : 6.17859e+06
+
+
+
+freqThreshold is: 50
+setPaths calculate MNI number: 46
+total calculate MNI number: 91
+setPaths time is: 0.049926
+createNodeSignatures time is: 0.057533
+makePattern time is: 0.005119
+total time is: 0.112681
+
+average time is : 28170.2
+
+
+
+freqThreshold is: 40
+setPaths calculate MNI number: 55
+total calculate MNI number: 101
+setPaths time is: 0.058126
+createNodeSignatures time is: 0.064821
+makePattern time is: 0.015012
+total time is: 0.138068
+
+average time is : 34517
+
+
+
+freqThreshold is: 40
+setPaths calculate MNI number: 106
+total calculate MNI number: 133
+setPaths time is: 0.100764
+createNodeSignatures time is: 0.057596
+makePattern time is: 0.032777
+total time is: 0.191258
+
+average time is : 47814.5
+
+
+
+freqThreshold is: 30
+setPaths calculate MNI number: 127
+total calculate MNI number: 165
+setPaths time is: 0.117041
+createNodeSignatures time is: 0.065292
+makePattern time is: 0.045311
+total time is: 0.227782
+
+average time is : 56945.5
+
+
+

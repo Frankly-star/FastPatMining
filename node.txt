@@ -1,0 +1,77 @@
+DATASET:WCGOALS
+
+freqThreshold is: 668
+setPaths time is: 0.93185
+setPaths2 time is: 0.03062
+
+freqThreshold is: 752
+setPaths time is: 0.920887
+setPaths2 time is: 0.030061
+
+
+freqThreshold is: 836
+setPaths time is: 0.776233
+setPaths2 time is: 0.030116
+
+
+freqThreshold is: 919
+setPaths time is: 0.417518
+setPaths2 time is: 0.024738
+
+--
+DATASET:OSCAR
+
+freqThreshold is: 584
+setPaths time is: 0.626325
+setPaths2 time is: 0.091675
+
+freqThreshold is: 657
+setPaths time is: 0.591029
+setPaths2 time is: 0.092249
+
+freqThreshold is: 731
+setPaths time is: 0.592722
+setPaths2 time is: 0.091946
+
+freqThreshold is: 804
+setPaths time is: 0.419782
+setPaths2 time is: 0.099531
+
+--
+DATASET:MICO
+
+freqThreshold is: 2276
+setPaths time is: 20.273
+setPaths2 time is: 1.92355
+
+freqThreshold is: 2558
+setPaths time is: 13.1435
+setPaths2 time is: 1.26619
+
+freqThreshold is: 2843
+setPaths time is: 9.98134
+setPaths2 time is: 0.764816
+
+
+freqThreshold is: 3127
+setPaths time is: 7.02079
+setPaths2 time is: 0.386904
+
+--
+DATASET:COVID
+
+freqThreshold is: 264
+setPaths time is: 6.8956
+setPaths2 time is: 0.414239
+
+freqThreshold is: 352
+setPaths time is: 3.53109
+setPaths2 time is: 0.394154
+
+freqThreshold is: 440
+setPaths time is: 3.32783
+setPaths2 time is: 0.294111
+
+freqThreshold is: 528
+setPaths time is: 3.15026
+setPaths2 time is: 0.324776
